@@ -1,0 +1,23 @@
+# Конфигурация/данные о персонаже
+name: Пуро 2 # Имя персонажа
+author: Changed / Alex Skid # Авторство
+description: Крылатый друг на вашем рабочем столе # Описание
+size: 128 # Размеры
+speed: 70 # Скорость движения
+frame_ms: 170 # Продолжительность кадра в сек. Тут примерно цикл 680 в м.с.
+assets_type: pictures # Тип ассетов персонажа. Поддерживается сетка и отдельными файлами.
+
+# Состояния персонажа (asset'ы)
+assets:
+  idle: assets/idle.png
+  speaking: assets/speaking.png
+  drag: assets/drag.png
+  fall: assets/fall.png
+  nofile: assets/nofile.png # Заменяет отсутствующее действие. Если отсутствует и он, используется idle
+  walk-left: [assets/walk-left.png, assets/walk-left-2.png, assets/walk-left-3.png, assets/walk-left-2.png]
+  walk-right: [assets/walk-right.png, assets/walk-right-2.png, assets/walk-right-3.png, assets/walk-right-2.png]
+
+# Интересная возможность в ассетах:
+# Ассеты в режиме pictures можно использовать gif анимации, ну или через массив указать:
+# ["assets/walk-left.png, assets/walk-left-2.png, assets/walk-left-3.png, assets/walk-left-2.png"]
+# последовательность картинок для зацикленной анимации.

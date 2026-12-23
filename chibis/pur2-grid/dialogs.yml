@@ -1,0 +1,72 @@
+interval: [35, 85]
+duration: 5
+click:
+  - Привет человек.
+  - Перетащи меня повыше. Покажу крылья!
+  - Фан факт - мой создатель ужасно ленивый
+random:
+  - Где то ты клацаешь мышкой... Прикольно :o
+  - Спасибо за то что приютил, я тебе должен хоть у меня и лапки.
+  - Мне скучно
+  - Бе бе бе :3
+stories:
+  - - Что тебя заинтересовало?
+    - Я - твой пуро. Я просто бегаю у тебя по экрану
+    - Я пока ничего не умею, у меня лапки. Но я не знаю что ещё сказать...
+locales:
+  EU:
+    click:
+      - Hi human.
+      - Drag me higher. I'll show you my wings!
+      - Fun fact — my creator is terribly lazy
+    random:
+      - You're clicking somewhere with the mouse... Cool :o
+      - Thanks for taking me in, I owe you even though I only have paws.
+      - I'm bored
+      - Be be be :3
+    stories:
+      - - What caught your interest?
+        - I'm your Puro. I just run around on your screen.
+        - I can't do much yet, I have paws. But I don't know what else to say...
+  PL:
+    click:
+      - Cześć, człowieku.
+      - Przeciągnij mnie wyżej. Pokażę skrzydła!
+      - Fun fact — mój twórca jest strasznie leniwy
+    random:
+      - Gdzieś tam klikasz myszką... Fajnie :o
+      - Dzięki, że mnie przyjąłeś, jestem ci dłużny, choć mam tylko łapki.
+      - Nudzę się
+      - Be be be :3
+    stories:
+      - - Co cię zainteresowało?
+        - Jestem twoim Puro. Po prostu biegam po twoim ekranie.
+        - Na razie nic nie umiem, mam łapki. Ale nie wiem, co jeszcze powiedzieć...
+  ES:
+    click:
+      - Hola, humano.
+      - Arrástrame más arriba. ¡Te mostraré las alas!
+      - Dato curioso — mi creador es terriblemente perezoso
+    random:
+      - Estás haciendo clic en algún lado con el ratón... Genial :o
+      - Gracias por acogerme, te debo una aunque solo tenga patitas.
+      - Estoy aburrido
+      - Be be be :3
+    stories:
+      - - ¿Qué te ha interesado?
+        - Soy tu Puro. Solo corro por tu pantalla.
+        - Todavía no sé hacer nada, tengo patitas. Pero no sé qué más decir...
+  DE:
+    click:
+      - Hallo Mensch.
+      - Zieh mich höher. Ich zeig dir meine Flügel!
+      - Fun Fact — mein Erschaffer ist furchtbar faul
+    random:
+      - Irgendwo klickst du mit der Maus... Cool :o
+      - Danke, dass du mich aufgenommen hast, ich bin dir was schuldig, auch wenn ich nur Pfoten habe.
+      - Mir ist langweilig
+      - Be be be :3
+    stories:
+      - - Was hat dich interessiert?
+        - Ich bin dein Puro. Ich laufe einfach auf deinem Bildschirm herum.
+        - Ich kann noch nichts, ich habe Pfoten. Aber ich weiß nicht, was ich sonst sagen soll...
