@@ -1,0 +1,15 @@
+name: Нокс
+author: FurrFX Lab
+description: Крылатый ночной гость
+size: 128
+speed: 70
+frame_ms: 170
+assets_type: pictures
+assets:
+  idle: assets/idle.png
+  speaking: assets/speaking.png
+  drag: assets/drag.png
+  fall: assets/fall.png
+  nofile: assets/nofile.png
+  walk-left: [assets/walk-left.png, assets/walk-left-2.png, assets/walk-left-3.png, assets/walk-left-2.png]
+  walk-right: [assets/walk-right.png, assets/walk-right-2.png, assets/walk-right-3.png, assets/walk-right-2.png]

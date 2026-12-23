@@ -1,0 +1,25 @@
+{
+  "name": "furrfx-ui",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test app.test.mjs",
+    "build": "tailwindcss -i style.css -o ../dist/style.css --minify && node build.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-alert-dialog": "^1.2.6",
+    "@radix-ui/react-dialog": "^1.3.6",
+    "@radix-ui/react-switch": "1.2.6",
+    "clsx": "2.1.1",
+    "lucide-react": "0.577.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "tailwind-merge": "3.5.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.2.1",
+    "esbuild": "0.27.3",
+    "jsdom": "27.3.0",
+    "tailwindcss": "4.2.1"
+  }
+}

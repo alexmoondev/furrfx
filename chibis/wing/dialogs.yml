@@ -1,0 +1,34 @@
+interval: [35, 85]
+duration: 5
+click:
+  - Привет! Я Нокс. Умею летать, но люблю гулять.
+  - Перетащи меня повыше. Покажу крылья!
+  - У меня на крыле снежинка?
+random:
+  - Тихо… Кажется, я слышу мышку.
+  - Устрою привал у края экрана.
+stories:
+  - - Знаешь, где я прячу звёзды?
+    - Между перьями! Хочешь одну?
+    - Лови! Только не забудь загадать желание.
+locales:
+  EU:
+    click: ["Hi, I'm Nox. I can fly, but I like walking.", "Drag me up to see my wings!"]
+    random: ["Shh… I hear a mouse.", "Time for a break."]
+    stories:
+      - ["Guess where I keep my stars?", "Between my feathers!", "Here's one. Make a wish!"]
+  PL:
+    click: ["Cześć, jestem Nox. Umiem latać, ale lubię spacery.", "Przeciągnij mnie wyżej!"]
+    random: ["Ciii… słyszę myszkę.", "Czas na przerwę."]
+    stories:
+      - ["Gdzie chowam gwiazdy?", "Między piórami!", "Złap jedną i pomyśl życzenie!"]
+  ES:
+    click: ["Hola, soy Nox. Sé volar, pero me gusta pasear.", "¡Arrástrame hacia arriba!"]
+    random: ["Silencio… Oigo un ratón.", "Hora de descansar."]
+    stories:
+      - ["¿Dónde escondo mis estrellas?", "¡Entre las plumas!", "¡Toma una y pide un deseo!"]
+  DE:
+    click: ["Hallo, ich bin Nox. Ich kann fliegen, gehe aber gern zu Fuß.", "Zieh mich nach oben!"]
+    random: ["Psst… Ich höre eine Maus.", "Zeit für eine Pause."]
+    stories:
+      - ["Wo verstecke ich meine Sterne?", "Zwischen meinen Federn!", "Fang einen und wünsch dir was!"]
